@@ -1,0 +1,33 @@
+[
+    {
+        "age": 18,
+        "friends": [
+            "002",
+            "003"
+        ],
+        "id": "001",
+        "name": "Quang"
+    },
+    {
+        "age": 20,
+        "friends": [
+            "001"
+        ],
+        "id": "002",
+        "name": "vy"
+    },
+    {
+        "age": 19,
+        "friends": [
+            "001"
+        ],
+        "id": "003",
+        "name": "Hung"
+    },
+    {
+        "age": 1,
+        "friends": [],
+        "id": "Hang",
+        "name": "20"
+    }
+]
